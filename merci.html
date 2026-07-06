@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merci pour ton achat !</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '740144888660844');
+fbq('track', 'PageView');
+fbq('track', 'Purchase', {
+  currency: "XOF",
+  value: 2000.00
+});
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=740144888660844&ev=Purchase&noscript=1&cd[currency]=XOF&cd[value]=2000.00"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+  }
+  .container {
+    max-width: 480px;
+  }
+  .checkmark {
+    width: 80px;
+    height: 80px;
+    background: #ff6b35;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 30px;
+    font-size: 40px;
+  }
+  h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: 800;
+  }
+  p {
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  .btn {
+    display: inline-block;
+    background: #ff6b35;
+    color: #0a0a0a;
+    font-weight: 800;
+    padding: 16px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: transform 0.2s;
+  }
+  .btn:hover {
+    transform: scale(1.05);
+  }
+  .note {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #777;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="checkmark">✓</div>
+    <h1>Merci pour ton achat !</h1>
+    <p>Ton programme <strong>Calisthénie à la Maison</strong> t'a été envoyé par email. Vérifie aussi tes spams si tu ne le vois pas d'ici quelques minutes.</p>
+    <a href="https://flexino-ebook.mychariow.shop" class="btn">Retour à la boutique</a>
+    <p class="note">Une question ? Contacte-nous directement sur la boutique.</p>
+  </div>
+</body>
+</html>
